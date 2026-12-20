@@ -21,3 +21,4 @@ docs/
 /installer/payload/
 /installer/*.syso
 /installer/guard/check.arm
+/build/macos-installer/
